@@ -4,7 +4,7 @@ Aplicación móvil para controlar los pagos y el presupuesto mensual del hogar.
 
 **Integrantes:** Julian Zapata Parra
 **Asignatura:** Desarrollo de Aplicaciones Móviles Multiplataforma, 2026
-**Alternativa escogida:** A, aplicación de temática propia (finanzas personales)
+**Alternativa escogida:** Proyecto cuenta clara
 
 ## Objetivo
 
@@ -157,4 +157,4 @@ npm test
 
 El proyecto continúa la aplicación CuentaClara hecha en clase, que guardaba los pagos en memoria con `setState`. De ella se conservan el modelo `Pago`, el formulario, las funciones de formato y la idea del resumen, con modificaciones. Para la entrega final se añadieron el backend, la base de datos, la autenticación, Provider y las pantallas de login, registro, detalle, presupuesto y perfil.
 
-Se usó Claude (Anthropic) como asistente para generar código, pruebas y documentación.
+Se usó Claude.
